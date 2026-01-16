@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        let a = 3;
+
+        switch (a) { //preferuje switch bo on dla mnie jest prostszy do zrozumienia   
+            case 2:
+
+                break;
+            case 5:
+                break;
+            case 4:
+            case 6:
+            case 7:
+            case 9:
+                console.log('btw')
+
+            case 3:
+                console.log('idk')
+                break;
+            default:
+                break;
+        }
+
+
+
+        if (a === 2) {
+            // do nothing
+        } else if (a === 5) {
+            // do nothing
+        } else if (a === 4 || a === 6 || a === 7 || a === 9) {
+            console.log('btw');
+            console.log('idk');
+        } else if (a === 3) {
+            console.log('idk');
+        } else {
+            // default: do nothing
+        }
+    </script>
+
+
+
+
+</body>
+
+</html>
